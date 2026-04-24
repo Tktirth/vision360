@@ -1,0 +1,49 @@
+{
+  "name": "vision360",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run --root .",
+    "test:watch": "vitest --root .",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "build": "vite build && cp -r public/images dist/images",
+    "firebase:host": "npx --yes firebase-tools serve",
+    "dev": "vite",
+    "start": "node server/index.js",
+    "server": "node server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bhumi-2303/vision360.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Bhumi-2303/vision360/issues"
+  },
+  "homepage": "https://github.com/Bhumi-2303/vision360#readme",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.2.0",
+    "bootstrap": "^5.3.8",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "firebase": "^12.10.0",
+    "multer": "^2.0.1",
+    "pannellum": "^2.5.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2",
+    "firebase-admin": "^13.8.0",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "vite": "^7.3.1",
+    "vitest": "^4.1.1"
+  }
+}
